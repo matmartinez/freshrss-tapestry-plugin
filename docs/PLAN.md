@@ -1,6 +1,6 @@
 # FreshRSS connector for Tapestry: implementation plan
 
-Status: design, ready to implement. Target repo: `/Users/matias/Developer/freshrss-tapestry-plugin`.
+Status: design, ready to implement. Target repo: this repository.
 
 Doc citations use the form `[API.md § Section]`, which refers to `Documentation/API.md` in the Tapestry repo (clone at `scratchpad/ref/Tapestry`). `[GS]` is `Documentation/GettingStarted.md`. FreshRSS citations point at files in `scratchpad/ref/FreshRSS` (commit `cc352133`).
 
