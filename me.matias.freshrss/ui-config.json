@@ -1,0 +1,44 @@
+{
+    "inputs": [
+        {
+            "name": "username",
+            "type": "text",
+            "prompt": "Username",
+            "placeholder": "Your FreshRSS username"
+        },
+        {
+            "name": "apiPassword",
+            "type": "text",
+            "prompt": "API Password",
+            "placeholder": "Set in FreshRSS › Profile (not your login password)"
+        },
+        {
+            "name": "show",
+            "type": "choices",
+            "prompt": "Show",
+            "value": "Unread and Read",
+            "choices": "Unread and Read, Unread Only, Starred Only"
+        },
+        {
+            "name": "label",
+            "type": "text",
+            "prompt": "Category or Label",
+            "value": "All",
+            "placeholder": "All, or one category/label name"
+        },
+        {
+            "name": "maxAge",
+            "type": "choices",
+            "prompt": "Look Back",
+            "value": "7 Days",
+            "choices": "7 Days, 1 Day, 3 Days, 14 Days, 30 Days"
+        },
+        {
+            "name": "showStatus",
+            "type": "switch",
+            "prompt": "Show Unread/Starred Labels",
+            "value": "on",
+            "placeholder": "Annotate items with their category and Unread / Starred state"
+        }
+    ]
+}

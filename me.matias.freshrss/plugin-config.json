@@ -1,0 +1,27 @@
+{
+    "id": "me.matias.freshrss",
+    "display_name": "FreshRSS",
+    "service_name": "FreshRSS",
+    "default_color": "orange",
+    "icon": "https://raw.githubusercontent.com/FreshRSS/FreshRSS/edge/p/themes/icons/favicon-256.png",
+    "item_style": "post",
+    "default_service_name_visibility": "hidden",
+    "site_prompt": "FreshRSS Server",
+    "site_placeholder": "https://rss.example.com",
+    "site_help": "The address of your FreshRSS installation, e.g. https://rss.example.com or https://example.com/freshrss. You can also paste the full API address ending in /api/greader.php.\n\nIn FreshRSS, enable API access (Administration › Authentication) and set an API password (Profile › API management).",
+    "needs_verification": true,
+    "verify_variables": true,
+    "hidden_tag_classes": [
+        "enclosure",
+        "enclosure-content",
+        "enclosure-description",
+        "enclosure-credits",
+        "x-netnewswire-hide",
+        "share_submission",
+        "wp-smiley",
+        "emoji"
+    ],
+    "refresh_status_code": 0,
+    "minimum_app_version": "2.0",
+    "version": 2
+}

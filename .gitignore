@@ -1,0 +1,7 @@
+.env
+.env.*
+node_modules/
+.DS_Store
+dist/
+.harness-state.json
+!.env.example

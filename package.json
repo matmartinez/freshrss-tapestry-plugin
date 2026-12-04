@@ -1,0 +1,22 @@
+{
+  "name": "freshrss-tapestry-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial FreshRSS connector for Tapestry (bundle: me.matias.freshrss/), with a mock Tapestry runtime and tests.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=spec \"test/unit/**/*.test.mjs\" \"test/contract/**/*.test.mjs\"",
+    "test:unit": "node --test --test-reporter=spec \"test/unit/**/*.test.mjs\"",
+    "test:contract": "node --test --test-reporter=spec \"test/contract/**/*.test.mjs\"",
+    "live": "node --test --test-reporter=spec --test-concurrency=1 \"test/live/**/*.test.mjs\"",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build-tapestry.mjs",
+    "harness": "node harness/run.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

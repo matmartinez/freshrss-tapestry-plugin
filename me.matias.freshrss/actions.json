@@ -1,0 +1,31 @@
+{
+    "items": [
+        {
+            "id": "star",
+            "name": "Star",
+            "icon": "tapestry.star",
+            "semantic": "favorite"
+        },
+        {
+            "id": "unstar",
+            "name": "Unstar",
+            "icon": "tapestry.star.fill",
+            "semantic": "favorite"
+        },
+        {
+            "id": "markRead",
+            "name": "Mark as Read",
+            "icon": "circle"
+        },
+        {
+            "id": "markUnread",
+            "name": "Mark as Unread",
+            "icon": "circle.fill"
+        },
+        {
+            "id": "refresh",
+            "name": "Refresh",
+            "role": "refresh"
+        }
+    ]
+}

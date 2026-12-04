@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "moduleDetection": "auto",
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "types": []
+  },
+  "include": [
+    "me.matias.freshrss/**/*.js",
+    "types/**/*.d.ts",
+    "harness/**/*.mjs",
+    "harness/**/*.d.ts",
+    "test/**/*.mjs",
+    "scripts/**/*.mjs"
+  ]
+}
